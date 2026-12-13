@@ -1,3 +1,4 @@
+
 name: Deploy PHP Application to AWS Elastic Beanstalk
 
 on:
@@ -39,5 +40,6 @@ jobs:
           create-environment-if-not-exists: false
           wait-for-deployment: true
           wait-for-environment-recovery: true
+
           
          
