@@ -1,6 +1,4 @@
-
 name: Deploy PHP Application to AWS Elastic Beanstalk
-
 on:
   push:
     branches:
